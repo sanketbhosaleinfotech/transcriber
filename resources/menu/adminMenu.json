@@ -1,0 +1,28 @@
+{
+  "menu": [
+    {
+      "url": "/",
+      "icon": "menu-icon icon-base ti tabler-dashboard",
+      "name": "Dashboard",
+      "slug": "dashboard"
+    },
+    {
+      "url": "/transcriptions",
+      "icon": "menu-icon icon-base ti tabler-file-text",
+      "name": "Transcriptions",
+      "slug": "transcriptions"
+    },
+    {
+      "url": "/admin",
+      "icon": "menu-icon icon-base ti tabler-shield-lock",
+      "name": "Admin Panel",
+      "slug": "admin_panel"
+    },
+    {
+      "url": "/settings",
+      "icon": "menu-icon icon-base ti tabler-settings",
+      "name": "Settings",
+      "slug": "settings"
+    }
+  ]
+}

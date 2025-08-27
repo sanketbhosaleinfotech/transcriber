@@ -1,0 +1,22 @@
+{
+  "menu": [
+    {
+      "url": "/",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "name": "dashboard",
+      "slug": "dashboard"
+    },
+    {
+      "url": "/",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "name": "dashboard",
+      "slug": "dashboard"
+    },
+    {
+      "url": "/",
+      "icon": "menu-icon icon-base ti tabler-smart-home",
+      "name": "dashboard",
+      "slug": "dashboard"
+    }
+  ]
+}

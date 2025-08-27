@@ -1,0 +1,8 @@
+C:\temp\whisper.cpp\ggml\src\ggml.c;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\ggml.c.obj
+C:\temp\whisper.cpp\ggml\src\ggml.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\ggml.cpp.obj
+C:\temp\whisper.cpp\ggml\src\ggml-alloc.c;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\ggml-alloc.obj
+C:\temp\whisper.cpp\ggml\src\ggml-backend.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\ggml-backend.obj
+C:\temp\whisper.cpp\ggml\src\ggml-opt.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\ggml-opt.obj
+C:\temp\whisper.cpp\ggml\src\ggml-threading.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\ggml-threading.obj
+C:\temp\whisper.cpp\ggml\src\ggml-quants.c;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\ggml-quants.obj
+C:\temp\whisper.cpp\ggml\src\gguf.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-base.dir\Release\gguf.obj

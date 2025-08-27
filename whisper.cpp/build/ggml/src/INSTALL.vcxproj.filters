@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\temp\whisper.cpp\build\CMakeFiles\77c434577abc69ef3043deb32492f0ec\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{336B3DFD-A57B-3A6F-9B6E-C351D4760BC0}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,14 @@
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\ggml-cpu.c;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\ggml-cpu\ggml-cpu.c.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\ggml-cpu.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\ggml-cpu\ggml-cpu.cpp.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\repack.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\ggml-cpu\repack.cpp.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\hbm.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\hbm.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\quants.c;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\ggml-cpu\quants.c.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\traits.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\traits.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\amx\amx.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\amx.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\amx\mmq.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\mmq.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\binary-ops.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\binary-ops.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\unary-ops.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\unary-ops.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\vec.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\vec.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\ops.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\ops.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\arch\x86\quants.c;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\ggml-cpu\arch\x86\quants.c.obj
+C:\temp\whisper.cpp\ggml\src\ggml-cpu\arch\x86\repack.cpp;C:\temp\whisper.cpp\build\ggml\src\ggml-cpu.dir\Release\ggml-cpu\arch\x86\repack.cpp.obj

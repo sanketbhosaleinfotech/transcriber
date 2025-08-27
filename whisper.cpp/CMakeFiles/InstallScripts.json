@@ -1,0 +1,19 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/temp/whisper.cpp/cmake_install.cmake",
+		"C:/temp/whisper.cpp/ggml/cmake_install.cmake",
+		"C:/temp/whisper.cpp/ggml/src/cmake_install.cmake",
+		"C:/temp/whisper.cpp/ggml/src/ggml-cpu/cmake_install.cmake",
+		"C:/temp/whisper.cpp/src/cmake_install.cmake",
+		"C:/temp/whisper.cpp/tests/cmake_install.cmake",
+		"C:/temp/whisper.cpp/examples/cmake_install.cmake",
+		"C:/temp/whisper.cpp/examples/cli/cmake_install.cmake",
+		"C:/temp/whisper.cpp/examples/bench/cmake_install.cmake",
+		"C:/temp/whisper.cpp/examples/server/cmake_install.cmake",
+		"C:/temp/whisper.cpp/examples/quantize/cmake_install.cmake",
+		"C:/temp/whisper.cpp/examples/vad-speech-segments/cmake_install.cmake",
+		"C:/temp/whisper.cpp/examples/deprecation-warning/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

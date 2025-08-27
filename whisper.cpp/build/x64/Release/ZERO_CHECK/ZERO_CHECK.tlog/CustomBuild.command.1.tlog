@@ -1,0 +1,10 @@
+^C:\TEMP\WHISPER.CPP\BUILD\CMAKEFILES\53AA6456DF0ADD72E69C5E50CC45A0CD\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/temp/whisper.cpp -BC:/temp/whisper.cpp/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/temp/whisper.cpp/build/whisper.cpp.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
